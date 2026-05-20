@@ -114,12 +114,11 @@ export default function LandingPage() {
       gridVariant="bento-grid"
       useInvertedBackground={true}
       products={[
-        { id: "p1", name: "Burger Classique", price: "1 000 FCFA", imageSrc: "http://img.b2bpic.net/free-photo/black-cheeseburger-topped-with-sesame-seeds_140725-3709.jpg" },
-        { id: "p2", name: "Chicken Burger", price: "2 000 FCFA", imageSrc: "http://img.b2bpic.net/free-photo/tasty-healthy-burgers-with-chicken-breast_1220-7107.jpg" },
-        { id: "p3", name: "Tacos Poulet", price: "1 500 FCFA", imageSrc: "http://img.b2bpic.net/free-photo/top-view-delicious-tacos-arrangement_23-2150770487.jpg" },
-        { id: "p4", name: "Croissant", price: "500 FCFA", imageSrc: "http://img.b2bpic.net/free-photo/croissant-with-chocolate-cream-flat-lay-wooden-cutting-board_176474-8150.jpg" },
-        { id: "p5", name: "Beignet Africain", price: "100 FCFA", imageSrc: "http://img.b2bpic.net/free-photo/delicious-cakes-wooden-board-wooden-table_114579-44858.jpg" },
-        { id: "p6", name: "Spaghetti Bolo", price: "2 500 FCFA", imageSrc: "http://img.b2bpic.net/free-photo/top-view-cheesy-pasta-white-plate_181624-24160.jpg" },
+        { id: "p1", name: "Burger Classique", price: "1 000 FCFA", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DzDpLIz2v6Uk6RrWBnmEOB8YcJ/uploaded-1779276447896-6gfzivne.jpg" },
+        { id: "p2", name: "Chicken Burger", price: "2 000 FCFA", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DzDpLIz2v6Uk6RrWBnmEOB8YcJ/uploaded-1779276447896-ty7qfafj.jpg" },
+        { id: "p3", name: "Tacos Poulet", price: "1 500 FCFA", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DzDpLIz2v6Uk6RrWBnmEOB8YcJ/uploaded-1779276447896-m7gvvvlp.jpg" },
+        { id: "p4", name: "Croissant", price: "500 FCFA", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DzDpLIz2v6Uk6RrWBnmEOB8YcJ/uploaded-1779276447896-09j9ztw3.jpg" },
+        { id: "p5", name: "Spécialité Maison", price: "2 500 FCFA", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DzDpLIz2v6Uk6RrWBnmEOB8YcJ/uploaded-1779276447896-msh5ynrl.jpg" },
       ]}
       title="Notre Carte"
       description="Une sélection gourmande faite maison."
