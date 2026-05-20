@@ -213,7 +213,7 @@ export default function LandingPage() {
           tags: [
             "Éducation",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/professional-chef-researching-new-cooking-techniques-kitchen-uses-laptop_482257-121161.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/professional-chef-researching-new-cooking-techniques-kitchen-uses-laptop_482257-121161.jpg?_wi=1",
         },
         {
           id: "f3",
@@ -347,7 +347,7 @@ export default function LandingPage() {
           id: "t3",
           name: "Tech Officer",
           role: "Développeur",
-          imageSrc: "http://img.b2bpic.net/free-photo/professional-chef-researching-new-cooking-techniques-kitchen-uses-laptop_482257-121161.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/professional-chef-researching-new-cooking-techniques-kitchen-uses-laptop_482257-121161.jpg?_wi=2",
         },
       ]}
       title="Notre Équipe d'Experts"
