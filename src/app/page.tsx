@@ -99,7 +99,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         { id: "f1", title: "Commandes en ligne", author: "IA Assistance", description: "Commandez votre repas préféré via Mobile Money.", tags: ["Simple", "Rapide"], imageSrc: "http://img.b2bpic.net/free-photo/woman-scanning-qr-code-with-phone-high-angle_23-2149357878.jpg" },
-        { id: "f2", title: "Formation Culinaire", author: "Certifié", description: "Apprenez les secrets de la pâtisserie et cuisine.", tags: ["Éducation"], imageSrc: "http://img.b2bpic.net/free-photo/professional-chef-researching-new-cooking-techniques-kitchen-uses-laptop_482257-121161.jpg" },
+        { id: "f2", title: "Formation Culinaire", author: "Certifié", description: "Apprenez les secrets de la pâtisserie et cuisine.", tags: ["Éducation"], imageSrc: "http://img.b2bpic.net/free-photo/professional-chef-researching-new-cooking-techniques-kitchen-uses-laptop_482257-121161.jpg?_wi=1" },
         { id: "f3", title: "IA Intelligente", author: "Chatbot 24/7", description: "Une IA pour vous conseiller les meilleurs plats.", tags: ["Moderne"], imageSrc: "http://img.b2bpic.net/free-photo/close-up-person-taking-photo-food_23-2149304448.jpg" },
       ]}
       title="Plateforme Food-Tech Complète"
@@ -149,7 +149,7 @@ export default function LandingPage() {
       team={[
         { id: "t1", name: "Toudonou Ange", role: "Fondateur", imageSrc: "http://img.b2bpic.net/free-photo/chief-cook-holds-pork-meat-fry-pan-kitchen_613910-12477.jpg" },
         { id: "t2", name: "Chef Marie", role: "Head Chef", imageSrc: "http://img.b2bpic.net/free-photo/chef-chopping-vegetables-cutting-board-preparing-ingredients_482257-121189.jpg" },
-        { id: "t3", name: "Tech Officer", role: "Développeur", imageSrc: "http://img.b2bpic.net/free-photo/professional-chef-researching-new-cooking-techniques-kitchen-uses-laptop_482257-121161.jpg" },
+        { id: "t3", name: "Tech Officer", role: "Développeur", imageSrc: "http://img.b2bpic.net/free-photo/professional-chef-researching-new-cooking-techniques-kitchen-uses-laptop_482257-121161.jpg?_wi=2" },
       ]}
       title="Notre Équipe d'Experts"
       description="Passionnés par la gastronomie et la technologie."
